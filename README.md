@@ -37,11 +37,6 @@ After a successful build, you can run the monitor executable from the build dire
 
 **Note:** To exit the application and return to the terminal, press `Ctrl + C`.
 
-## Screenshots
-
-### Real-time System Overview
-![Monitor Demo](./instruction_images/monitor_demo.png)
-
 ## Credits and License
 
 The UI framework and basic project structure are provided by Udacity. The implementation of the Linux parser and system logic are my original contributions. This project is distributed under the terms of the Creative Commons Attribution-NonCommercial-NoDerivs 3.0 License.
